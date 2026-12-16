@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9ff36">
+  <meta name="description" content="Typecrime — an unruly, hands-on typographic poster studio.">
+  <title>Typecrime — poster studio</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Bebas+Neue&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="wordmark" href="./" aria-label="Typecrime home">TYPE<span>CRIME</span></a>
+    <p>MAKE A SCENE. BREAK THE GRID.</p>
+    <div class="mast-actions"><button class="text-button" id="undo" type="button" aria-label="Undo">↶ UNDO</button><button class="text-button" id="redo" type="button" aria-label="Redo">↷ REDO</button></div>
+  </header>
+  <main>
+    <section class="workbench" aria-label="Poster studio">
+      <div class="canvas-wrap">
+        <div class="canvas-heading"><span>LIVE COMPOSITION</span><span id="canvas-size">1080 × 1350</span></div>
+        <canvas id="poster" width="1080" height="1350" aria-label="Preview of your typographic poster"></canvas>
+      </div>
+      <div class="controls">
+        <div class="control-head"><div><p class="eyebrow">ISSUE 001 / NO RULES</p><h1>MAKE IT<br><i>LOUD.</i></h1></div><button id="randomize" class="square-button" type="button">↻<span>RANDOMISE</span></button></div>
+        <label class="field-label" for="headline">YOUR WORDS <span>MAX 42</span></label>
+        <textarea id="headline" maxlength="42" rows="2" aria-label="Poster headline">NO QUIET
+PLEASE</textarea>
+        <div class="field-row">
+          <label>TYPEFACE<select id="font"><option value="Anton">Anton</option><option value="Archivo Black">Archivo Black</option><option value="Bebas Neue">Bebas Neue</option><option value="Impact">Impact / system</option></select></label>
+          <label>SIZE <output id="size-value">210</output><input id="font-size" type="range" min="90" max="300" value="210"></label>
+        </div>
+        <div class="field-row">
+          <label>TRACKING <output id="tracking-value">-2</output><input id="tracking" type="range" min="-12" max="30" value="-2"></label>
+          <label>LINE HEIGHT <output id="line-value">0.82</output><input id="line-height" type="range" min="60" max="130" value="82"></label>
+        </div>
+        <div class="field-row">
+          <label>ROTATION <output id="rotation-value">-4°</output><input id="rotation" type="range" min="-25" max="25" value="-4"></label>
+          <label>DISTORTION <output id="distortion-value">0</output><input id="distortion" type="range" min="0" max="16" value="0"></label>
+        </div>
+        <div class="color-row">
+          <label>INK <input id="ink" type="color" value="#111111"></label>
+          <label>PAPER <input id="paper" type="color" value="#e9ff36"></label>
+          <label>HIT <input id="accent" type="color" value="#ff5b24"></label>
+        </div>
+        <div class="field-row pattern-row">
+          <label>BACKDROP<select id="pattern"><option value="plain">Plain field</option><option value="stripes">Warning stripes</option><option value="checker">Checkerboard</option><option value="burst">Sunburst</option></select></label>
+          <label>INK TEXTURE<select id="texture"><option value="none">Clean</option><option value="grain">Paper grain</option><option value="halftone">Halftone</option></select></label>
+        </div>
+        <div class="presets"><span>QUICK HITS</span><button type="button" data-preset="riot">RIOT</button><button type="button" data-preset="night">NIGHT SHIFT</button><button type="button" data-preset="warning">WARNING</button></div>
+        <div class="export-row"><button id="export-png" class="primary-button" type="button">↓ EXPORT PNG</button><button id="export-svg" class="outline-button" type="button">↗ SVG</button></div>
+        <p class="hint" id="hint" aria-live="polite">A little chaos. A lot of character.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="info-strip"><span>TYPE IS A WEAPON. USE IT WELL.</span><span>MAKE SOMETHING THAT WON’T SIT STILL.</span><a href="README.md">ABOUT THIS STUDIO ↗</a></footer>
+</body>
+</html>
