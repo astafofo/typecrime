@@ -1,6 +1,6 @@
 # Typecrime — poster studio
 
-**Planned demo URL:** `https://astafofo.github.io/typecrime/` (planned; not published)
+**Live demo:** https://astafofo.github.io/typecrime/
 
 A deliberately loud, browser-only type poster maker. Build a composition, rough it up, and export a PNG or clean SVG.
 
